@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Haraka Risiti",
+  "short_name": "Haraka",
+  "description": "Quick receipts, sales records and reports for your shop. Works offline.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f1e4",
+  "theme_color": "#d6281f",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
