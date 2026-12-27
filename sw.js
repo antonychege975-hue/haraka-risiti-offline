@@ -1,7 +1,7 @@
 /* Haraka Risiti service worker: keeps the whole app on the phone so it opens and works with no internet.
    Change VERSION whenever you replace index.html so phones pick up the new copy. */
-const VERSION = 'haraka-risiti-v22';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg'];
+const VERSION = 'haraka-risiti-v23';
+const SHELL = ['./', 'index.html', 'haraka-sync.js', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})))).then(() => self.skipWaiting()));
