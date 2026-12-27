@@ -1,6 +1,6 @@
 /* Haraka Risiti service worker: keeps the whole app on the phone so it opens and works with no internet.
    Change VERSION whenever you replace index.html so phones pick up the new copy. */
-const VERSION = 'haraka-risiti-v23';
+const VERSION = 'haraka-risiti-v24';
 const SHELL = ['./', 'index.html', 'haraka-sync.js', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => {
